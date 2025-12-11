@@ -1,0 +1,9 @@
+[1] TEXT: You wake up in a quiet meadow at dawn. NEXT: 2, 3
+[2] TEXT: You follow a narrow dirt trail toward the hills. NEXT: 4, 5
+[3] TEXT: You walk toward a distant ruined tower on the horizon. NEXT: 6
+[4] TEXT: You find a small campsite with a dying campfire. NEXT: 7
+[5] TEXT: You reach an old wooden bridge over a deep ravine. NEXT: 7, 8
+[6] TEXT: You arrive at the base of the ruined tower’s crumbling wall. NEXT: 8
+[7] TEXT: You discover a hidden journal describing a forgotten treasure. NEXT: 9
+[8] TEXT: You uncover a concealed stone door leading underground. NEXT: 9
+[9] TEXT: You step into a chamber filled with faint light and ancient carvings. NEXT:
